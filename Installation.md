@@ -23,4 +23,4 @@
 1. Установите Python 3.10+, Docker и Docker Compose.
 2. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ваш_логин/spotify-analytics-backend.git
+   git clone https://github.com/ваш_логин/Backend-Spotistat.git
